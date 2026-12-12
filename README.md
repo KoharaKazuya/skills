@@ -57,6 +57,7 @@ gh skill install KoharaKazuya/skills <skill-name> --agent claude-code --scope us
 * TDD 実装の共通手順
 * PR レビューの共通観点
 * コードベース理解を支援する手順
+* 資料やレポートを作成する手順（[`useful-document`](useful-document/SKILL.md)）。目的と想定読者に合わせて、読み手が必要な情報を見つけ、判断や行動に移せるように構成します。
 
 このリポジトリに含めるべきでないもの:
 
